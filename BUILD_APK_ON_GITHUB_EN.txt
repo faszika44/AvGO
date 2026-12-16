@@ -1,0 +1,18 @@
+AlternativGO V0.2.0 – Build an APK automatically with GitHub Actions
+
+The project includes a cloud build workflow because the local packaging environment does not contain the Android SDK or Gradle.
+
+STEPS
+1. Extract the project ZIP.
+2. Create a GitHub repository (it can be private).
+3. Upload the complete contents of the AlternativGO_Android folder to the repository root. Include the hidden .github folder.
+4. Open the repository's Actions tab.
+5. Select the "AlternativGO Android APK" workflow.
+6. Click "Run workflow", then confirm with the green button.
+7. Wait for the run to finish successfully.
+8. Open the successful run and download the "AlternativGO-Android-V0.2.0-APK" artifact.
+9. Extract the artifact ZIP and install app-debug.apk on an Android 16 or newer device.
+
+The workflow provisions JDK 17, Gradle 9.5.0, Android SDK Platform 36 and Build Tools 36.0.0. It produces a debug-signed APK suitable for direct testing/sideloading. Google Play distribution requires a separately signed release build.
+
+Uploading the project to GitHub and starting the workflow must be done by the project owner. The APK is only produced after the workflow has actually run.

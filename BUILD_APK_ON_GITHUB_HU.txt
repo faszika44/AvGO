@@ -1,0 +1,21 @@
+AlternatívGO V0.2.0 – APK automatikus elkészítése GitHub Actions segítségével
+
+Miért van erre szükség?
+A projekt APK-vá fordításához Android SDK és Gradle kell. Ha ez nincs telepítve a saját gépeden, a mellékelt GitHub Actions munkafolyamat felhőben végzi el a fordítást.
+
+LÉPÉSEK
+1. Csomagold ki a projektet.
+2. Hozz létre egy új GitHub-adattárat (repository). Lehet privát is.
+3. Töltsd fel az AlternativGO_Android mappa TELJES TARTALMÁT az adattár gyökerébe. A rejtett .github mappát is töltsd fel; ebben van az automatikus build munkafolyamata.
+4. A GitHub-adattárban nyisd meg az Actions fület.
+5. A bal oldalon válaszd az „AlternativGO Android APK” munkafolyamatot.
+6. Kattints a „Run workflow” gombra, majd a zöld „Run workflow” gombra.
+7. Várd meg, amíg a futás zöld pipát kap.
+8. Nyisd meg a sikeres futást, görgess az Artifacts részhez, és töltsd le az „AlternativGO-Android-V0.2.0-APK” csomagot.
+9. Csomagold ki: az app-debug.apk fájlt kell telepíteni az Android 16 vagy újabb készülékre.
+
+FONTOS
+- A GitHub Actions automatikusan telepíti a JDK 21-et, a Gradle 9.5.0-t és az Android 16 (API 36) SDK-t.
+- Ez debug aláírású, telepíthető APK. A Google Play áruházba való kiadáshoz külön release-aláírás szükséges.
+- A GitHub-fiókba történő feltöltést és a „Run workflow” indítását a projekt tulajdonosának kell elvégeznie; ezt a csomag önmagában nem tudja megtenni.
+- A build sikerességét a GitHub Actions naplója jelzi. Az APK elkészüléséig a munkafolyamatot ténylegesen le kell futtatni.
